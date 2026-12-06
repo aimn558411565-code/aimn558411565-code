@@ -1,59 +1,27 @@
-## Hi there 👋
+# 💫 About Me:
+An expert in the world of cybersecurity, I work with a clandestine community.
 
-<!--
-**aimn558411565-code/aimn558411565-code** is a <div align="center">
-​<!-- Header Banner (يمكنك استبدال الرابط بصورة البانر المخصصة بعد رفعها على المستودع) -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:003b2b,100:00ff9c&height=220&section=header&text=CYBER%20YIELDS&fontSize=56&fontColor=00ff9c&fontAlignY=38&desc=Penetration%20Testing%20%E2%80%A2%20Vulnerability%20Research%20%E2%80%A2%20Offensive%20Security&descAlignY=60&descSize=16&animation=fadeIn" width="100%" />
-​<!-- Animated Terminal Typing -->
-<a href="https://www.google.com/search?q=https://github.com/aimn558411565-code">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00FF9C&center=true&vCenter=true&width=680&lines=Penetration+Tester+%26+Vulnerability+Researcher;Red+Team+Operations+%E2%80%A2+Bug+Bounty+Hunting;Breaking+Systems+to+Build+Stronger+Defenses" alt="Typing SVG" />
-</a>
-​</div> _special_ ✨ repository because its `README.md` (this file) appears on <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:003b2b,100:00ff9c&height=220&section=header&text=CYBER%20YIELDS&fontSize=56&fontColor=00ff9c&fontAlignY=38&desc=Penetration%20Testing%20%E2%80%A2%20Vulnerability%20Research%20%E2%80%A2%20Offensive%20Security&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="CYBER YIELDS — Penetration Testing, Vulnerability Research, and Offensive Security" />
+## 🌐 Socials:
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/1p.cu1) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:aimn558411565@gmail.com) 
 
-<a href="https://github.com/aimn558411565-code">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00FF9C&center=true&vCenter=true&width=680&lines=Penetration+Tester+%26+Vulnerability+Researcher;Red+Team+Operations+%E2%80%A2+Bug+Bounty+Hunting;Breaking+Systems+to+Build+Stronger+Defenses" alt="Penetration testing, vulnerability research, red team operations, and bug bounty hunting" />
-</a>
+# 💻 Tech Stack:
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Realm](https://img.shields.io/badge/Realm-39477F?style=for-the-badge&logo=realm&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Cypress](https://img.shields.io/badge/-cypress-%23E5E5E5?style=for-the-badge&logo=cypress&logoColor=058a5e) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![Objective-C](https://img.shields.io/badge/OBJECTIVE--C-%233A95E3.svg?style=for-the-badge&logo=apple&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Scaleway](https://img.shields.io/badge/SCALEWAY-%234f0599.svg?style=for-the-badge&logo=scaleway&logoColor=white) ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-%230167ff.svg?style=for-the-badge&logo=digitalOcean&logoColor=white) ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-FDEE21?style=for-the-badge&logo=apachespark&logoColor=black) ![Bun](https://img.shields.io/badge/Bun-%23000000.svg?style=for-the-badge&logo=bun&logoColor=white) ![Chakra](https://img.shields.io/badge/chakra-%234ED1C5.svg?style=for-the-badge&logo=chakraui&logoColor=white) ![Buefy](https://img.shields.io/badge/Buefy-7957D5?style=for-the-badge&logo=buefy&logoColor=48289E) ![Apache Hadoop](https://img.shields.io/badge/Apache%20Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Metero JS](https://img.shields.io/badge/meteorjs-%23d74c4c.svg?style=for-the-badge&logo=meteor&logoColor=white) ![Phoenix Framework](https://img.shields.io/badge/phoenixframework-%23FD4F00.svg?style=for-the-badge&logo=phoenixframework&logoColor=black) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![SolidJS](https://img.shields.io/badge/SolidJS-2c4f7c?style=for-the-badge&logo=solid&logoColor=c8c9cb) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![CrateDB](https://img.shields.io/badge/CrateDB-009DC7?style=for-the-badge&logo=CrateDB&logoColor=white) ![PlanetScale](https://img.shields.io/badge/planetscale-%23000000.svg?style=for-the-badge&logo=planetscale&logoColor=white) ![Proto.io](https://img.shields.io/badge/Proto.io-161637?style=for-the-badge&logo=proto.io&logoColor=00e5ff)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=aimn558411565&theme=vue-dark&hide_border=true&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=aimn558411565&theme=vue-dark&hide_border=true)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=aimn558411565&theme=vue-dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
 
-<br />
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=aimn558411565&theme=vue-dark&no-frame=false&no-bg=false&margin-w=4)
 
-<a href="https://github.com/aimn558411565-code">
-  <img src="https://img.shields.io/badge/GitHub-aimn558411565--code-0d1117?style=for-the-badge&logo=github&logoColor=00ff9c" alt="GitHub profile: aimn558411565-code" />
-</a>
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-</div>
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=aimn558411565&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ---
+[![](https://komarev.com/ghpvc/?username=aimn558411565&icon=0&color=0)](https://visitcount.itsvg.in)
 
-## About Me
-
-I’m **Cyber Yields** — a penetration tester and vulnerability researcher focused on offensive security. I’m interested in red team operations and bug bounty hunting, with a goal of breaking systems to help build stronger defenses.
-
-## Focus Areas
-
-- Penetration Testing
-- Vulnerability Research
-- Offensive Security
-- Red Team Operations
-- Bug Bounty Hunting
-
-## Connect
-
-- **GitHub:** [@aimn558411565-code](https://github.com/aimn558411565-code)
-
-<div align="center">
-  <sub>Breaking systems to build stronger defenses.</sub>
-</div> GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
