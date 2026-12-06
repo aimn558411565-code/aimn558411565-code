@@ -1,7 +1,14 @@
 ## Hi there 👋
 
 <!--
-**aimn558411565-code/aimn558411565-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on <div align="center">
+**aimn558411565-code/aimn558411565-code** is a <div align="center">
+​<!-- Header Banner (يمكنك استبدال الرابط بصورة البانر المخصصة بعد رفعها على المستودع) -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:003b2b,100:00ff9c&height=220&section=header&text=CYBER%20YIELDS&fontSize=56&fontColor=00ff9c&fontAlignY=38&desc=Penetration%20Testing%20%E2%80%A2%20Vulnerability%20Research%20%E2%80%A2%20Offensive%20Security&descAlignY=60&descSize=16&animation=fadeIn" width="100%" />
+​<!-- Animated Terminal Typing -->
+<a href="https://www.google.com/search?q=https://github.com/aimn558411565-code">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00FF9C&center=true&vCenter=true&width=680&lines=Penetration+Tester+%26+Vulnerability+Researcher;Red+Team+Operations+%E2%80%A2+Bug+Bounty+Hunting;Breaking+Systems+to+Build+Stronger+Defenses" alt="Typing SVG" />
+</a>
+​</div> _special_ ✨ repository because its `README.md` (this file) appears on <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:003b2b,100:00ff9c&height=220&section=header&text=CYBER%20YIELDS&fontSize=56&fontColor=00ff9c&fontAlignY=38&desc=Penetration%20Testing%20%E2%80%A2%20Vulnerability%20Research%20%E2%80%A2%20Offensive%20Security&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="CYBER YIELDS — Penetration Testing, Vulnerability Research, and Offensive Security" />
 
